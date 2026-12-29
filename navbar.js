@@ -72,7 +72,7 @@ class CustomNavbar extends HTMLElement {
         }
 </style>
       <nav>
-        <a href="/" class="logo">
+        <a href="index.html" class="logo">
           <i data-feather="truck"></i>
           Rural Rescue Ride
         </a>
@@ -80,10 +80,10 @@ class CustomNavbar extends HTMLElement {
           <i data-feather="menu"></i>
         </button>
         <ul>
-          <li><a href="/"><i data-feather="home"></i> Home</a></li>
-          <li><a href="/about.html"><i data-feather="info"></i> About</a></li>
-          <li><a href="/driver-login.html"><i data-feather="log-in"></i> Driver Login</a></li>
-          <li><a href="/driver-register.html"><i data-feather="user-plus"></i> Register</a></li>
+          <li><a href="index.html"><i data-feather="home"></i> Home</a></li>
+          <li><a href="about.html"><i data-feather="info"></i> About</a></li>
+          <li><a href="driver-login.html"><i data-feather="log-in"></i> Driver Login</a></li>
+          <li><a href="driver-register.html"><i data-feather="user-plus"></i> Register</a></li>
         </ul>
 </nav>
     `;

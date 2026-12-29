@@ -41,7 +41,7 @@ class CustomFooter extends HTMLElement {
             <a href="/privacy.html">Privacy Policy</a>
             <a href="/terms.html">Terms of Service</a>
             <a href="/contact.html">Contact Us</a>
-            <a href="/about.html">About</a>
+            <a href="about.html">About</a>
         </div>
 <p>&copy; Made By Debanjan Ghosh</p>
           <p class="text-sm text-gray-400 mt-2">Emergency Ambulance Service for Rural Communities</p>
